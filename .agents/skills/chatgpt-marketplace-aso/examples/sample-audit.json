@@ -1,0 +1,45 @@
+{
+  "queries": [
+    "ledgerparse",
+    "invoice parser",
+    "parse invoice",
+    "invoice extraction",
+    "pdf to csv",
+    "receipt to csv",
+    "pdf to excel",
+    "receipt scanner",
+    "accounting export"
+  ],
+  "target": {
+    "name": "LedgerParse",
+    "title": "LedgerParse",
+    "subtitle": "Read business documents fast",
+    "description": "Upload a document from your office and get structured tables back for your finance workflow. Review extracted line items before saving. Requires a connected account. Maximum file size is 20 MiB. Complex scans can require manual verification. Output accuracy depends on scan quality and layout."
+  },
+  "candidate": {
+    "name": "LedgerParse",
+    "title": "LedgerParse",
+    "subtitle": "Invoice & receipt PDF to CSV parser",
+    "description": "LedgerParse is an invoice parser and receipt scanner for fast PDF to CSV, PDF to Excel, and receipt to CSV invoice extraction. Parse invoice line items, totals, dates, and tax fields from PDF or image files into clean accounting export files (CSV, XLSX, JSON). Supports files up to 20 MiB; verify complex scans before booking."
+  },
+  "competitors": [
+    {
+      "name": "QuickInvoice",
+      "title": "QuickInvoice",
+      "subtitle": "Invoice PDF to CSV & Excel",
+      "description": "Fast invoice parser that converts PDF to CSV and PDF to Excel spreadsheets."
+    },
+    {
+      "name": "ScanBook",
+      "title": "ScanBook",
+      "subtitle": "Receipt scanner to CSV",
+      "description": "Receipt scanner for receipt to CSV and accounting export workflows."
+    },
+    {
+      "name": "ExtractFlow",
+      "title": "ExtractFlow",
+      "subtitle": "AI invoice extraction tool",
+      "description": "Automated invoice extraction to parse invoice PDFs into structured tables."
+    }
+  ]
+}

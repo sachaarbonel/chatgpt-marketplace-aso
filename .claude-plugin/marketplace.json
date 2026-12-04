@@ -1,0 +1,14 @@
+{
+  "name": "sachaarbonel-chatgpt-marketplace-aso",
+  "owner": {
+    "name": "Sacha Arbonel",
+    "url": "https://github.com/sachaarbonel"
+  },
+  "plugins": [
+    {
+      "name": "chatgpt-marketplace-aso",
+      "source": "./",
+      "description": "Audit and optimize ChatGPT App/Plugin Marketplace and MCP server rankings with live SERP scraping, BM25 gap analysis, and competitor teardowns."
+    }
+  ]
+}

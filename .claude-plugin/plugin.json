@@ -1,0 +1,14 @@
+{
+  "name": "chatgpt-marketplace-aso",
+  "version": "1.0.0",
+  "description": "Audit and optimize ChatGPT App/Plugin Marketplace and MCP server rankings using live read-only SERP scraping, field-weighted BM25 gap analysis, competitor teardowns, and tool metadata tuning.",
+  "author": {
+    "name": "Sacha Arbonel",
+    "url": "https://github.com/sachaarbonel"
+  },
+  "repository": "https://github.com/sachaarbonel/chatgpt-marketplace-aso",
+  "license": "MIT",
+  "skills": [
+    "./.agents/skills/chatgpt-marketplace-aso"
+  ]
+}
